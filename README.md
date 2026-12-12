@@ -8,7 +8,7 @@ I'm interested in **AI evaluation and reliability**: how we test that AI agents 
 
 **Projects here**
 - [iot-blind-navigation-nodemcu](https://github.com/KeerthanaKeziahL/iot-blind-navigation-nodemcu): obstacle and water detection with voice alerts for visually impaired users (BTech mini project)
-- [CPR-Trainer](https://github.com/Lurieno/CPR-Trainer): CPR compression-rhythm trainer on Raspberry Pi + Sense HAT (Uppsala group project)
+- CPR-Trainer: CPR compression-rhythm trainer on Raspberry Pi + Sense HAT (Uppsala group project, private repo)
 - [smart-meal-planning](https://github.com/KeerthanaKeziahL/smart-meal-planning): HCI prototype for a meal-planning and food-waste app
 - [DockerKuberAws_Keerthana](https://github.com/KeerthanaKeziahL/DockerKuberAws_Keerthana): hands-on Docker, Kubernetes and AWS exercises
 
